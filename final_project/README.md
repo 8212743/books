@@ -20,23 +20,6 @@ The project demonstrates:
 - Postman (for API testing)  
 - Git & GitHub  
 
-## 🚀 How to Run the Project
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yapdiangcokrissia/expressBookReviews.git
-   cd expressBookReviews/final_project
-2. Install dependencies:
-   ```bash
-   npm install
-3. Start the server:
-   ```bash
-   node index.js
-   Server runs on http://localhost:5000
-4. Run the client functions (Axios tests):
-   ```bash
-   node client.js
-
 ## Tasks Completed
 Task 1–9: API endpoints tested in Postman
 Task 10: Get all books (Async/Await)
