@@ -1,7 +1,4 @@
-# 📚 Express Book Reviews – Final Project
-
-## 🔗 Project URL
-[https://github.com/yapdiangcokrissia/expressBookReviews](https://github.com/yapdiangcokrissia/expressBookReviews)
+# 📚Book Reviews – Final Project
 
 ## 📖 Description
 This repository contains my completed final project for the **Express Book Reviews** assignment.  
